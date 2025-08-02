@@ -1,0 +1,2 @@
+./resolve-secrets.sh ./secrets.env-nw1wup3wb23.us.saas
+
